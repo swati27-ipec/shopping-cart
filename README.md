@@ -1,16 +1,59 @@
-# React + Vite
+# 🛒 Shopping Cart Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce shopping cart application built using React.js.  
+The application allows users to browse products, view product details, add items to cart, manage quantities, and calculate the final bill dynamically.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Product Management
+- Fetch products using API
+- Display product cards
+- View detailed product information
+- Show:
+  - Product image
+  - Name
+  - Brand
+  - Category
+  - Rating
+  - Discount
+  - Description
+  - Price
 
-## React Compiler
+### Cart Functionality
+- Add products to cart
+- Prevent duplicate products
+- Increase/decrease product quantity
+- Remove products from cart
+- Dynamic bill calculation
+- Grand total generation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript (ES6+)
+- React Router
+- Context API
+- CSS
+- Vite
+- REST API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshots
+
+### Product Listing
+
+![Home](public/screenshots/home.png)
+
+### Product Details
+
+![Details](public/screenshots/details.png)
+
+### Shopping Cart
+
+![Cart](public/screenshots/cart.png)
+
+## ▶️ Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/swati27-ipec/shopping-cart.git
